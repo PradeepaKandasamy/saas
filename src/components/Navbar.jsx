@@ -27,8 +27,8 @@ const Navbar = () => {
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-2 cursor-pointer"
         >
-          <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center neon-glow">
-            <Zap className="text-white w-6 h-6 fill-white" />
+          <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center neon-glow">
+            <img src="/favicon.png" alt="GROWTHX Logo" className="w-full h-full object-cover" />
           </div>
           <span className="text-2xl font-display font-bold text-white tracking-tighter">
             GROWTH<span className="text-primary">X</span>

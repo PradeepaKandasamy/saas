@@ -41,8 +41,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16 pb-16 border-b border-white/5">
           <div className="col-span-1 lg:col-span-1">
             <div className="flex items-center gap-2 mb-6">
-              <div className="w-8 h-8 bg-primary rounded flex items-center justify-center">
-                <Zap className="text-white w-5 h-5 fill-white" />
+              <div className="w-8 h-8 rounded flex items-center justify-center overflow-hidden">
+                <img src="/favicon.png" alt="GROWTHX Logo" className="w-full h-full object-cover" />
               </div>
               <span className="text-2xl font-display font-bold text-white">GROWTHX</span>
             </div>
